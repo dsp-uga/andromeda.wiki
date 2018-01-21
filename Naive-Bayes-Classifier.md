@@ -76,8 +76,8 @@ The conditional independence assumption of naive Bayes is so critical: it substa
 
 # Optimization
 
-* [Smoothing](http://link/to/it)
-* [Regularization](http://link/to/it)
+* [Smoothing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Laplace-Smoothing)
+* [Regularization](https://github.com/dsp-uga/team-andromeda-p1/wiki/Regularization)
 
 
 
