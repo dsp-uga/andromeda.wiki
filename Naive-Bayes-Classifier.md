@@ -47,7 +47,7 @@ Since the denominator is the same across all documents, we can effectively ignor
 
 <br>
 
-<img src="https://latex.codecogs.com/gif.latex?\hat{y}&space;=&space;\text{argmax}_{k\in1,&space;...,&space;K}P(Y=y_k)\prod^d_i{(P(x_i)|Y=y_k)}" title="\hat{y} = \text{argmax}_{k\in1, ..., K}P(Y=y_k)\prod^d_i{(P(x_i)|Y=y_k)}" />
+<img src="https://latex.codecogs.com/gif.latex?\hat{y}&space;=&space;\text{argmax}_{k\in1,&space;...,&space;K}P(Y=y_k)\prod^d_i{P(x_i|Y=y_k)}" title="\hat{y} = \text{argmax}_{k\in1, ..., K}P(Y=y_k)\prod^d_i{P(x_i|Y=y_k)}" />
 
 <br>
 <br>
