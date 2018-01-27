@@ -1,6 +1,6 @@
 # Introduction
 
-Naive Bayes classifier is a probabilistic classifier based on applying Bayes' Theorem of conditional probabilities with strong independence (naive) assumptions between each feature. 
+Naive Bayes classifier is a probabilistic classifier based on applying Bayes' Theorem of conditional probabilities with strong independence (naive) assumptions between each feature.
 
 Naive Bayes is a technique for constructing classifiers: models that assign class labels to problem instances, represented as vectors of feature values, where the class labels are drawn from some finite set. It is a family of algorithms based on the principle of Bayes Theorem: all naive Bayes classifiers assume that the value of a particular feature is independent of the value of any other feature, given the class variable.
 
@@ -10,12 +10,18 @@ Naive Bayes classifiers can be trained very efficiently in a supervised learning
 
 <br>
 
+$$
+P(Y=y_k|X=\vec{x}) = \frac{P(Y=y_k)P(X=\vec{x}|Y=y_k)}{P(X=\vec{x})}
+$$
+
+<br>
+
 <img src="https://latex.codecogs.com/gif.latex?P(Y&space;=&space;y_k|X&space;=&space;\vec{x})&space;=&space;\frac{P(Y&space;=&space;y_k)P(X=\vec{x}|Y=y_k)}{P(X=\vec{x})}" title="P(Y = y_k|X = \vec{x}) = \frac{P(Y = y_k)P(X=\vec{x}|Y=y_k)}{P(X=\vec{x})}" />
 
 where:
 
-  * <img src="https://latex.codecogs.com/gif.latex?X" title="X" />: the data matrix, <img src="https://latex.codecogs.com/gif.latex?n&space;\times&space;d" title="n \times d" /> matrix 
-   
+  * <img src="https://latex.codecogs.com/gif.latex?X" title="X" />: the data matrix, <img src="https://latex.codecogs.com/gif.latex?n&space;\times&space;d" title="n \times d" /> matrix
+
      (<img src="https://latex.codecogs.com/gif.latex?n" title="n" /></a> instances, each with <img src="https://latex.codecogs.com/gif.latex?d" title="d" /> dimensions (features), each belongs to one of <img src="https://latex.codecogs.com/gif.latex?k" title="k" /> possible classes (levels)
   * <img src="https://latex.codecogs.com/gif.latex?\vec{x}&space;=&space;\{x_1,&space;x_2,&space;...&space;,&space;x_d\}&space;\in&space;X" title="\vec{x} = \{x_1, x_2, ... , x_d\} \in X" />: <img src="https://latex.codecogs.com/gif.latex?\vec{x}&space;\in&space;X" title="\vec{x} \in X" />, an instance in the data
   * <img src="https://latex.codecogs.com/gif.latex?Y" title="Y" />: the label vector, <img src="https://latex.codecogs.com/gif.latex?n&space;\times&space;1" title="n \times 1" /> vector
@@ -23,9 +29,9 @@ where:
 
 <br>
 
-However, in practice, it is intractable to deal with joint probabilities, especially when the dimensionality of the data <img src="https://latex.codecogs.com/gif.latex?\vec{x}" title="\vec{x}" /> is extremely high. (That is to say, <img src="https://latex.codecogs.com/gif.latex?d" title="d" /> is greatly large.) 
+However, in practice, it is intractable to deal with joint probabilities, especially when the dimensionality of the data <img src="https://latex.codecogs.com/gif.latex?\vec{x}" title="\vec{x}" /> is extremely high. (That is to say, <img src="https://latex.codecogs.com/gif.latex?d" title="d" /> is greatly large.)
 
-Hence, "**naive**" Bayes assumes that each word conditionally independent of the others, given the label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" />. Therefore, the conditional probabilities of each word, given the label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" />, will not be affected by other words: <img src="https://latex.codecogs.com/gif.latex?P(x_i|Y&space;=&space;y_k,&space;\vec{x})&space;=&space;P(x_i|Y=y_k)" title="P(x_i|Y = y_k, \vec{x}) = P(x_i|Y=y_k)" />. Then the original problem above will be: 
+Hence, "**naive**" Bayes assumes that each word conditionally independent of the others, given the label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" />. Therefore, the conditional probabilities of each word, given the label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" />, will not be affected by other words: <img src="https://latex.codecogs.com/gif.latex?P(x_i|Y&space;=&space;y_k,&space;\vec{x})&space;=&space;P(x_i|Y=y_k)" title="P(x_i|Y = y_k, \vec{x}) = P(x_i|Y=y_k)" />. Then the original problem above will be:
 
 <br>
 
@@ -33,8 +39,8 @@ Hence, "**naive**" Bayes assumes that each word conditionally independent of the
 
 where:
 
-  * <img src="https://latex.codecogs.com/gif.latex?X" title="X" />: the data matrix, <img src="https://latex.codecogs.com/gif.latex?n&space;\times&space;d" title="n \times d" /> matrix 
-   
+  * <img src="https://latex.codecogs.com/gif.latex?X" title="X" />: the data matrix, <img src="https://latex.codecogs.com/gif.latex?n&space;\times&space;d" title="n \times d" /> matrix
+
      (<img src="https://latex.codecogs.com/gif.latex?n" title="n" /></a> instances, each with <img src="https://latex.codecogs.com/gif.latex?d" title="d" /> dimensions (features), each belongs to one of <img src="https://latex.codecogs.com/gif.latex?k" title="k" /> possible classes (levels)
   * <img src="https://latex.codecogs.com/gif.latex?\vec{x}&space;=&space;\{x_1,&space;x_2,&space;...&space;,&space;x_d\}&space;\in&space;X" title="\vec{x} = \{x_1, x_2, ... , x_d\} \in X" />: <img src="https://latex.codecogs.com/gif.latex?\vec{x}&space;\in&space;X" title="\vec{x} \in X" />, an instance in the data
   * <img src="https://latex.codecogs.com/gif.latex?x_i" title="x_i" />: value for feature <img src="https://latex.codecogs.com/gif.latex?i" title="i" />, <img src="https://latex.codecogs.com/gif.latex?i&space;=&space;1,&space;2,&space;...,&space;d" title="i = 1, 2, ..., d" />
@@ -52,7 +58,7 @@ Since the denominator is the same across all documents, we can effectively ignor
 <br>
 <br>
 
-# Document Classification 
+# Document Classification
 
 In the document classification, we are curious about: "__*What is the probability of the document class, given the document itself?*__" If we are using individual word counts as features, then consider a document as a single instance <img src="https://latex.codecogs.com/gif.latex?\vec{x}" title="\vec{x}" /> with <img src="https://latex.codecogs.com/gif.latex?d" title="d" /> features, where <img src="https://latex.codecogs.com/gif.latex?d" title="d" /> is the number of unique words across all the vocabulary. Conditional independence in naive Bayes imposes the bag-of-words model, where word order does not matter, only word frequency.
 
@@ -64,7 +70,7 @@ The conditional independence assumption of naive Bayes is so critical: it substa
 
 1. Not Conditionally Independent
 
-    In practice, replicates are common in the data, which are clearly dependent entities, but naive Bayes will treat them as independent to each other, given the class label. 
+    In practice, replicates are common in the data, which are clearly dependent entities, but naive Bayes will treat them as independent to each other, given the class label.
 
 2. Continuous Attributes
 
@@ -78,19 +84,3 @@ The conditional independence assumption of naive Bayes is so critical: it substa
 
 * [Smoothing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Laplace-Smoothing)
 * [Regularization](https://github.com/dsp-uga/team-andromeda-p1/wiki/Regularization)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
