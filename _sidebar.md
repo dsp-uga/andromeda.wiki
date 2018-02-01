@@ -7,13 +7,8 @@
 - [Scalable Document Classification](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification)
   * [Bag-of-words Model](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#bag-of-words-model)
   * [Preprocessing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#preprocessing)
-      1. stopwords
-      2. stemming
-      3. punctuation
   * [Feature Extraction](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#feature-extraction)
-    tf-idf, hashing
   * [Possible Models](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#possible-models) 
-    NB, KNN, LR, random forest
 - [Naive Bayes](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes-Classifier)
   * Theory
      1. conditional probability
