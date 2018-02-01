@@ -1,5 +1,3 @@
-# IDE settings for PySpark
-
 ## Anaconda Interpreter
 
 One first needs to add specific PySpark paths to the ones of the Anaconda Interpreter
