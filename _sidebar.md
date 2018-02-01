@@ -3,6 +3,7 @@
   * Python
   * Apache Spark
   * Google Cloud Platform
+- Hierarchy of Categories
 - Natural Language Processing
 - Scalable Document Classification
   * Bag-of-words model

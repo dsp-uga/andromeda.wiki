@@ -10,12 +10,6 @@ Naive Bayes classifiers can be trained very efficiently in a supervised learning
 
 <br>
 
-$$
-P(Y=y_k|X=\vec{x}) = \frac{P(Y=y_k)P(X=\vec{x}|Y=y_k)}{P(X=\vec{x})}
-$$
-
-<br>
-
 <img src="https://latex.codecogs.com/gif.latex?P(Y&space;=&space;y_k|X&space;=&space;\vec{x})&space;=&space;\frac{P(Y&space;=&space;y_k)P(X=\vec{x}|Y=y_k)}{P(X=\vec{x})}" title="P(Y = y_k|X = \vec{x}) = \frac{P(Y = y_k)P(X=\vec{x}|Y=y_k)}{P(X=\vec{x})}" />
 
 where:
