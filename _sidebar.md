@@ -3,8 +3,8 @@
   * Python
   * Apache Spark
   * Google Cloud Platform
-- Hierarchy of Categories
-- Natural Language Processing
+- [Hierarchy of Categories](https://github.com/dsp-uga/team-andromeda-p1/wiki/Hierarchy-of-Categories)
+- [Natural Language Processing](https://en.wikipedia.org/wiki/Neuro-linguistic_programming)
 - [Scalable Document Classification](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification)
   * [Preprocessing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#preprocessing)
   * [Feature Extraction](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#feature-extraction)
