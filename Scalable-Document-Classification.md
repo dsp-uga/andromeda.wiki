@@ -41,7 +41,10 @@
   ```
   Term Frequency: is a scoring of the frequency of the word in the current document.
   Inverse Document Frequency: is a scoring of how rare the word is across documents.
-  IDF is calculated by log(N/n_t) where N is the number of documents, and nt is the number of documents the specific word t appears in
+  
+  IDF is calculated by log(N/n_t) 
+  (where N is the number of documents
+         nt is the number of documents the specific word t appears in)
   ```
   The scores are a weighting where not all words are equally as important or interesting.
 
