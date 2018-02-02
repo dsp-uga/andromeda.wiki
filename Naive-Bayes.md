@@ -1,4 +1,10 @@
-# Introduction
+# Theory
+
+## Conditional Probability
+
+## Bayes Theorem
+
+## Naive Bayes Classifier
 
 Naive Bayes classifier is a probabilistic classifier based on applying Bayes' Theorem of conditional probabilities with strong independence (naive) assumptions between each feature.
 
@@ -6,11 +12,16 @@ Naive Bayes is a technique for constructing classifiers: models that assign clas
 
 Naive Bayes classifiers can be trained very efficiently in a supervised learning setting. In many practical applications, parameter estimation for naive Bayes models uses the method of maximum likelihood. That is to say, one can work with the naive Bayes model without accepting Bayesian probability or using any Bayesian methods. Despite the naive design and oversimplified assumptions, naive Bayes classifiers have worked quite well in many complex real-world situations. An advantage of naive Bayes is that it only requires a small number of training data to estimate the parameters necessary for classification.
 
-# Method
+### Method
+
+Based on Bayes theorem, the conditional probabilities of class <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" />, given the data <img src="https://latex.codecogs.com/gif.latex?\vec{x}" title="\vec{x}" /> can be written as follows:
 
 <br>
 
 <img src="https://latex.codecogs.com/gif.latex?P(Y&space;=&space;y_k|X&space;=&space;\vec{x})&space;=&space;\frac{P(Y&space;=&space;y_k)P(X=\vec{x}|Y=y_k)}{P(X=\vec{x})}" title="P(Y = y_k|X = \vec{x}) = \frac{P(Y = y_k)P(X=\vec{x}|Y=y_k)}{P(X=\vec{x})}" />
+
+<br>
+<br>
 
 where:
 
@@ -23,6 +34,7 @@ where:
 
 <br>
 
+
 However, in practice, it is intractable to deal with joint probabilities, especially when the dimensionality of the data <img src="https://latex.codecogs.com/gif.latex?\vec{x}" title="\vec{x}" /> is extremely high. (That is to say, <img src="https://latex.codecogs.com/gif.latex?d" title="d" /> is greatly large.)
 
 Hence, "**naive**" Bayes assumes that each word conditionally independent of the others, given the label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" />. Therefore, the conditional probabilities of each word, given the label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" />, will not be affected by other words: <img src="https://latex.codecogs.com/gif.latex?P(x_i|Y&space;=&space;y_k,&space;\vec{x})&space;=&space;P(x_i|Y=y_k)" title="P(x_i|Y = y_k, \vec{x}) = P(x_i|Y=y_k)" />. Then the original problem above will be:
@@ -30,6 +42,9 @@ Hence, "**naive**" Bayes assumes that each word conditionally independent of the
 <br>
 
 <img src="https://latex.codecogs.com/gif.latex?P(Y&space;=&space;y_k|X=\vec{x})&space;=&space;\frac{P(Y&space;=&space;y_k)\prod^d_i{&space;P(x_i|Y=y_k)}&space;}{P(X=\vec{x})}&space;\propto&space;P(Y&space;=&space;y_k)\prod^d_i{&space;P(x_i|Y=y_k)}" title="P(Y = y_k|X=\vec{x}) = \frac{P(Y = y_k)\prod^d_i{ P(x_i|Y=y_k)} }{P(X=\vec{x})} \propto P(Y = y_k)\prod^d_i{ P(x_i|Y=y_k)}" />
+
+<br>
+<br>
 
 where:
 
@@ -52,13 +67,13 @@ Since the denominator is the same across all documents, we can effectively ignor
 <br>
 <br>
 
-# Document Classification
+# NB in Document Classification
 
 In the document classification, we are curious about: "__*What is the probability of the document class, given the document itself?*__" If we are using individual word counts as features, then consider a document as a single instance <img src="https://latex.codecogs.com/gif.latex?\vec{x}" title="\vec{x}" /> with <img src="https://latex.codecogs.com/gif.latex?d" title="d" /> features, where <img src="https://latex.codecogs.com/gif.latex?d" title="d" /> is the number of unique words across all the vocabulary. Conditional independence in naive Bayes imposes the bag-of-words model, where word order does not matter, only word frequency.
 
 Then, the word probabilities can be computed with simple term frequencies. Specifically, the probability of a particular word given a label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" />, <img src="https://latex.codecogs.com/gif.latex?P(x_i|Y=y_k)" title="P(x_i|Y=y_k)" />, is the frequency that word appears in documents of label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" /> divided by the total frequency that word appears in all documents.
 
-# Discussion
+# Drawbacks
 
 The conditional independence assumption of naive Bayes is so critical: it substantially reduces the number of required estimated parameters. It works well in practice, however, it has some important drawbacks to be aware of:
 
@@ -76,5 +91,15 @@ The conditional independence assumption of naive Bayes is so critical: it substa
 
 # Optimization
 
-* [Smoothing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Laplace-Smoothing)
-* [Regularization](https://github.com/dsp-uga/team-andromeda-p1/wiki/Regularization)
+## Laplace Smoothing
+
+### Introduction
+
+### Pseudocount
+
+### Application
+
+  * Classification
+  * Bag-of-words Model
+
+## Regularization
