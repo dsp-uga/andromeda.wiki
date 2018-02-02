@@ -39,8 +39,8 @@
 
   TF-IDF is short for Term Frequency – Inverse Document Frequency, or TF-IDF, where:
   ```
-  Term Frequency: is a scoring of the frequency of the word in the current document.
-  Inverse Document Frequency: is a scoring of how rare the word is across documents.
+  Term Frequency: a scoring of the frequency of the word in the current document.
+  Inverse Document Frequency: a scoring of how rare the word is across documents.
   
   IDF is calculated by log(N/n_t) 
   (where N is the number of documents
