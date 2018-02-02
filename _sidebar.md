@@ -1,8 +1,8 @@
 ### Contents
 - [Environments Setting](https://github.com/dsp-uga/team-andromeda-p1/wiki/Environment-Setting)
-  * Python
-  * Apache Spark
-  * Google Cloud Platform
+  * Python(https://www.python.org/downloads/)
+  * Apache Spark(https://spark.apache.org/downloads.html)
+  * Google Cloud Platform(https://cloud.google.com/)
 - [Hierarchy of Categories](https://github.com/dsp-uga/team-andromeda-p1/wiki/Hierarchy-of-Categories)
 - [Natural Language Processing](https://en.wikipedia.org/wiki/Neuro-linguistic_programming)
 - [Scalable Document Classification](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification)
