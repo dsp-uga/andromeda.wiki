@@ -20,15 +20,3 @@
     1. Features: Hashing
     2. [Laplace Smoothing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#laplace-smoothing)
     3. [Regularization](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#regularization)
-- Logistic Regression
-  * Theory
-  * LR in document classification
-  * drawbacks and solutions
-- KNN
-  * Theory
-  * LR in document classification
-  * drawbacks and solutions
-- Random Forest
-  * Theory
-  * LR in document classification
-  * drawbacks and solutions
