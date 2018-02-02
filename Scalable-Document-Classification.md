@@ -1,7 +1,12 @@
 # Preprocessing
-1. stopwords
-2. stemming
-3. punctuation
+1. Remove Stopwords
+   Removing stopwords is able to partially solve the problem of bag-of-word. Stopwords are those words that does not contain as much “informational content” to the model. Therefore, they don't contribute to successful classification. By removing stopwords, more "meaningful" words will have higher weight, which, in turn, contributes to classifying each document into accurate label.
+
+2. Stemming
+   Stemming of words
+
+3. Removing Punctuation
+   Punctuation in text normally appears right before, after or in between words. Therefore, it is impossible to get rid of them by simple splitting by space. We can get a lot of fuzzy words after splitting and in process, each of them will be considered as different words which could result in information loss in classification. Therefore, removing punctuation is essential.
 
 # Feature Extraction
 * Bag-of-words
@@ -46,10 +51,6 @@
   (where N is the number of documents
          nt is the number of documents the specific word t appears in)
   ```
-  The scores are a weighting where not all words are equally as important or interesting.
-
-The scores have the effect of highlighting words that are distinct (contain useful information) in a given document.
-* hashing
 
 # Possible Models 
 NB, KNN, LR, random forest
