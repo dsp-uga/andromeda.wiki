@@ -11,17 +11,16 @@
   * [Feature Extraction](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#feature-extraction)
   * [Possible Models](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#possible-models)
 - [Naive Bayes](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes)
-  * Theory
-     1. conditional probability
-     2. Bayes Theorem
-     3. naive?
-     4. NB classifier
-  * drawbacks & solutions of NB
-  * NB in document classification
-  * Optimization
+  * [Theory](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#theory)
+     1. [Conditional Probability](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#conditional-probability)
+     2. [Bayes Theorem](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#bayes-theorem)
+     3. [NB classifier](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#naive-bayes-classifier)
+  * [NB in Document Classification](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#nb-in-document-classification)
+  * [Drawbacks](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#drawbacks)
+  * [Optimization](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#optimization)
     1. features: hashing, tf-idf(question) instead of counts
-    2. [laplace/laplacian smoothing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Laplace-Smoothing)
-    3. [L1 regularization](https://github.com/dsp-uga/team-andromeda-p1/wiki/Regularization)
+    2. [Laplace Smoothing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#laplace-smoothing)
+    3. [Regularization](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#regularization)
 - Logistic Regression
   * Theory
   * LR in document classification
