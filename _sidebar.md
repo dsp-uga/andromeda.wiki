@@ -6,7 +6,6 @@
 - Hierarchy of Categories
 - Natural Language Processing
 - [Scalable Document Classification](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification)
-  * [Bag-of-words Model](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#bag-of-words-model)
   * [Preprocessing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#preprocessing)
   * [Feature Extraction](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#feature-extraction)
   * [Possible Models](https://github.com/dsp-uga/team-andromeda-p1/wiki/Scalable-Document-Classification#possible-models)
