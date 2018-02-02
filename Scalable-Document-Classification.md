@@ -4,8 +4,8 @@
    Removing stopwords is able to partially solve the problem of bag-of-word. Stopwords are those words that does not contain as much “informational content” to the model. Therefore, they don't contribute to successful classification. By removing stopwords, more "meaningful" words will have higher weight, which, in turn, contributes to classifying each document into accurate label.
 
 2. Stemming
-
-   Stemming of words
+   
+   Different forms of a word are used in documents for grammatical reasons, such as work, works, working and worked. In addition, words such as democracy, democratic, and democratization are related words with similar meaning. It seems to be useful to consider such words as one word.
 
 3. Removing Punctuation
 
@@ -56,4 +56,5 @@
   ```
 
 # Possible Models 
-NB, KNN, LR, random forest
+There are several possible models for document classification. For example, there are [Naive Bayes](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes), Logistic Regrassion, Random Forest and K Nearest Neighbors.
+
