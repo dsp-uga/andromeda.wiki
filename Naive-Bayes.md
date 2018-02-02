@@ -51,7 +51,7 @@ Therefore, the Bayes theorem can also be written as the following equation:
 
 <img src="https://latex.codecogs.com/gif.latex?\Rightarrow&space;P(B_i|A)&space;=&space;\frac{P(B|A_i)P(A_i)}{\sum_jP(B|A_j)P(A_j)&space;}" title="\Rightarrow P(B_i|A) = \frac{P(B|A_i)P(A_i)}{\sum_jP(B|A_j)P(A_j) }" />
 
-</p
+</p>
 
 
 ## Naive Bayes Classifier
@@ -180,4 +180,4 @@ Laplace Smoothing ()
 
 [1] [Conditional Porbability - Yale University, Department of Statistics](http://www.stat.yale.edu/Courses/1997-98/101/condprob.htm)
 [2] [Bayes Theorem - Wikipedia](https://en.wikipedia.org/wiki/Bayes%27_theorem)
-[3]
+[3] [Naive Bayes Text Classification - Stanford University](https://nlp.stanford.edu/IR-book/html/htmledition/naive-bayes-text-classification-1.html)
