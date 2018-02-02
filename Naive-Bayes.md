@@ -2,7 +2,57 @@
 
 ## Conditional Probability
 
+In probability theory, the conditional probability of an event B is the probability that the event will occur, given the knowledge that an event A has already occurred. <img src="https://latex.codecogs.com/gif.latex?P(B|A)" title="P(B|A)" /> is the notation for the conditional probability of event B, given event A.
+If events A and B are not independent, then the probability of the intersection of A and B (the probability that both events occur) is defined by <img src="https://latex.codecogs.com/gif.latex?P(A\cap&space;B)&space;=&space;P(A)P(B|A)" title="P(A\cap B) = P(A)P(B|A)" />. That is to say, by this definition, we can derive the conditional probability <img src="https://latex.codecogs.com/gif.latex?P(B|A)" title="P(B|A)" /> is as follows: (assumes the probability of event A occur <img src="https://latex.codecogs.com/gif.latex?P(A)" title="P(A)" /> is greater than 0)
+
+<p align = "center">
+
+<img src="https://latex.codecogs.com/gif.latex?P(B|A)&space;=&space;\frac{P(A\cap&space;B)}{P(A)}" title="P(B|A) = \frac{P(A\cap B)}{P(A)}" />
+
+</p>
+
+For the probability of the intersection of three events A, B, and C, we can follow the definition above and express as <img src="https://latex.codecogs.com/gif.latex?P(A\cap&space;B\cap&space;C)&space;=&space;P(A)P(B|A)P(C|A\cap&space;B)" title="P(A\cap B\cap C) = P(A)P(B|A)P(C|A\cap B)" />.
+
 ## Bayes Theorem
+
+According to the conditional probability definition, Bayes theorem describes the probability of an event, based on prior knowledge of conditions that might be related to the event. Bayes theorem is stated mathematically as follows:
+
+<p align = "center">
+
+<img src="https://latex.codecogs.com/gif.latex?P(B|A)&space;=&space;\frac{P(A|B)P(B)}{P(A)}" title="P(B|A) = \frac{P(A|B)P(B)}{P(A)}" />
+
+</p>
+
+where A and B are events and <img src="https://latex.codecogs.com/gif.latex?P(A)" title="P(A)" /> is greater than 0.
+
+- <img src="https://latex.codecogs.com/gif.latex?P(B|A)" title="P(B|A)" /> is the conditional probability as above: the probability of event B occurs, given event A has already occurred.
+- <img src="https://latex.codecogs.com/gif.latex?P(A|B)" title="P(A|B)" /> is the probability of event A occurs, given event B has already occurred.
+- <img src="https://latex.codecogs.com/gif.latex?P(A)" title="P(A)" /> and <img src="https://latex.codecogs.com/gif.latex?P(B)" title="P(B)" /> are the marginal probabilities of event A and event B.
+
+The theorem is based on stating the probability of event A is the sum of the conditional probabilities of event A given that event B has or has not occurred, which can be expressed as follows:
+
+<p align = "center">
+<img src="https://latex.codecogs.com/gif.latex?P(A)&space;=&space;P(A|B)P(B)&space;&plus;&space;P(A|B^c)P(B^c)" title="P(A) = P(A|B)P(B) + P(A|B^c)P(B^c)" />
+</p>
+
+If event A and event B are independent, then:
+
+<p align = "center">
+<img src="https://latex.codecogs.com/gif.latex?P(A)P(B)&space;&plus;&space;P(A)P(B^c)&space;=&space;P(A)(P(B)&plus;P(B^c))&space;=&space;P(A)(1)&space;=&space;P(A)" title="P(A)P(B) + P(A)P(B^c) = P(A)(P(B)+P(B^c)) = P(A)(1) = P(A)" />
+</p>
+
+Therefore, the Bayes theorem can also be written as the following equation:
+
+<p align = "center">
+
+<img src="https://latex.codecogs.com/gif.latex?P(B|A)&space;=&space;\frac{P(A|B)P(B)}{P(A|B)P(B)&plus;P(A|B^c)P(B^c)}" title="P(B|A) = \frac{P(A|B)P(B)}{P(A|B)P(B)+P(A|B^c)P(B^c)}" />
+
+<br>
+
+<img src="https://latex.codecogs.com/gif.latex?\Rightarrow&space;P(B_i|A)&space;=&space;\frac{P(B|A_i)P(A_i)}{\sum_jP(B|A_j)P(A_j)&space;}" title="\Rightarrow P(B_i|A) = \frac{P(B|A_i)P(A_i)}{\sum_jP(B|A_j)P(A_j) }" />
+
+</p
+
 
 ## Naive Bayes Classifier
 
@@ -73,25 +123,46 @@ In the document classification, we are curious about: "__*What is the probabilit
 
 Then, the word probabilities can be computed with simple term frequencies. Specifically, the probability of a particular word given a label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" />, <img src="https://latex.codecogs.com/gif.latex?P(x_i|Y=y_k)" title="P(x_i|Y=y_k)" />, is the frequency that word appears in documents of label <img src="https://latex.codecogs.com/gif.latex?y_k" title="y_k" /> divided by the total frequency that word appears in all documents.
 
+For example, to obtain the class of label with largest probabilities, we will have to calculate the following two probabilities for each label:
+
+- <img src="https://latex.codecogs.com/gif.latex?P(x_i|Y=y_k)&space;=&space;P(\text{word}_i|\text{label}_k)&space;=&space;\frac{\text{count}_i}{\text{total-count}_k}" title="P(x_i|Y=y_k) = P(\text{word}_i|\text{label}_k) = \frac{\text{count}_i}{\text{total-count}_k}" />
+
+  The conditional probability of word i, given label k, is the same as the word count of word i in label k divided by the total word count in label k.
+
+<br>
+
+- <img src="https://latex.codecogs.com/gif.latex?P(Y=y_k)&space;=&space;P(\text{label}_k)&space;=&space;\frac{\text{document-number}_k}{\text{total-document-number}_k}" title="P(Y=y_k) = P(\text{label}_k) = \frac{\text{document-number}_k}{\text{total-document-number}_k}" />
+
+  The prior probability of label k is the same as the number of documents in label k divided by the total numbers of documents in the whole training set.
+
+Since many probabilities are multiplied, this can result in a floating point underflow. It is therefore better to perform the computation by adding logarithms transformation to the probabilities. The multiplication of the probabilities will become the summation of log-probabilities. The class with the highest log probability score is still the most probable.
+
+Notice that if there is a word j in training data but not in testing data, the count of the word j will be 0, and the conditional probability of the word j, given label k, will be 0. Based on the equation above, the product of all probability will be 0. Since we can not always include all the words both in the training data and testing data, the problem of word count 0 will be solved by [Laplace Smoothing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#laplace-smoothing).
+
+
+
 # Drawbacks
 
 The conditional independence assumption of naive Bayes is so critical: it substantially reduces the number of required estimated parameters. It works well in practice, however, it has some important drawbacks to be aware of:
 
-1. Not Conditionally Independent
+1. **Not Conditionally Independent**
 
     In practice, replicates are common in the data, which are clearly dependent entities, but naive Bayes will treat them as independent to each other, given the class label.
 
-2. Continuous Attributes
+2. **Continuous Attributes**
 
     In most data, including document classification, are not boolean. Rather, they are continuous. We can fairly modify Naive Bayes to Gaussian Naive Bayes, where attributes are i.i.d. Gaussian, but then we assume our data are Gaussian, which may not be true in practice.
 
-3. Observed data in testing but not training
+3. **Observed data in testing but not training**
 
     In document classification, the parameters in training the naive Bayes classifier consists of word counting. However, when a word <img src="https://latex.codecogs.com/gif.latex?X_i" title="X_i" /> are in a testing set but not in training set, the corresponding probability <img src="https://latex.codecogs.com/gif.latex?P(X_i|Y)" title="P(X_i|Y)" /> will be 0 by default. The problem is, computing <img src="https://latex.codecogs.com/gif.latex?P(X_1|Y)P(X_2|Y)...P(X_n|Y)" title="P(X_1|Y)P(X_2|Y)...P(X_n|Y)" /> for a document with a single probabilty of 0 will result in a 0 for entire statement.
 
 # Optimization
 
 ## Laplace Smoothing
+
+Laplace Smoothing ()
+
 
 ### Introduction
 
@@ -103,3 +174,10 @@ The conditional independence assumption of naive Bayes is so critical: it substa
   * Bag-of-words Model
 
 ## Regularization
+
+
+## Citation
+
+[1] [Conditional Porbability - Yale University, Department of Statistics](http://www.stat.yale.edu/Courses/1997-98/101/condprob.htm)
+[2] [Bayes Theorem - Wikipedia](https://en.wikipedia.org/wiki/Bayes%27_theorem)
+[3]

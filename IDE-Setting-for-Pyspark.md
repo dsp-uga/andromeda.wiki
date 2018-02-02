@@ -1,3 +1,13 @@
+## PyCharm or IntelliJ Idea
+
+IntelliJ Idea is a complete IDE with, between others, Java, Scala and Python pluggins. PyCharm is an equivalent IDE, but with Python as only pluggin (therefore lighter).
+
+Download one of those two IDEs (community edition)
+* PyCharm: https://www.jetbrains.com/pycharm/download/
+* IntelliJ Idea: https://www.jetbrains.com/idea/download/
+
+If you choose IntelliJ Idea, you must install the Python pluggin, which is not incorporated by default.
+
 ## Anaconda Interpreter
 
 One first needs to add specific PySpark paths to the ones of the Anaconda Interpreter
