@@ -32,7 +32,20 @@
   (1) [1, 2, 1, 1, 2, 1, 1, 0, 0, 0]
   (2) [1, 1, 1, 1, 0, 0, 0, 1, 1, 1]
   ```
-* tf-idf
+* TF-IDF
+  There's a problem with simple bag-of-words model that words appearing very frequently start to dominate in the document with large score. However, such words may not contain as much “informational content” to the model.
+
+  TF-IDF is able to rescale the frequency of words by how often each of them appear in all documents. This could potentially weaken or solve the problem stated above.
+
+  TF-IDF is short for Term Frequency – Inverse Document Frequency, or TF-IDF, where:
+  ```
+  Term Frequency: is a scoring of the frequency of the word in the current document.
+  Inverse Document Frequency: is a scoring of how rare the word is across documents.
+  IDF is calculated by log(N/n_t) where N is the number of documents, and nt is the number of documents the specific word t appears in
+  ```
+  The scores are a weighting where not all words are equally as important or interesting.
+
+The scores have the effect of highlighting words that are distinct (contain useful information) in a given document.
 * hashing
 
 # Possible Models 
