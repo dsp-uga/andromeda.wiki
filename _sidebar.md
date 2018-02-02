@@ -1,5 +1,5 @@
 ### Contents
-- [Environments Setting] (https://github.com/dsp-uga/team-andromeda-p1/wiki/Environment-Setting)
+- [Environments Setting](https://github.com/dsp-uga/team-andromeda-p1/wiki/Environment-Setting)
   * Python
   * Apache Spark
   * Google Cloud Platform
