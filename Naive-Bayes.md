@@ -161,20 +161,15 @@ The conditional independence assumption of naive Bayes is so critical: it substa
 
 ## Laplace Smoothing
 
-Laplace Smoothing ()
+Laplace Smoothing is also called additive smoothing or Lidstone smoothing (but it's different as Laplacian smoothing), which is a technique used to smooth categorical data.
 
+In Naive Bayes document classifier, Laplace smoothing is used to fix the problem of zero word count. For those words in the training data but not in the testing data, Laplace smoothing can solve the problem of 0 conditional probability as follows:
 
-### Introduction
+<p align = "center">
+<img src="https://latex.codecogs.com/gif.latex?P(\text{word}_i|\text{label}_k)&space;=&space;\frac{\text{count}_i&plus;1}{\text{total-count}_k&plus;V}" title="P(\text{word}_i|\text{label}_k) = \frac{\text{count}_i+1}{\text{total-count}_k+V}" />
+</p>
 
-### Pseudocount
-
-### Application
-
-  * Classification
-  * Bag-of-words Model
-
-## Regularization
-
+Therefore, when the word count is zero, the nominator will be 1 instead of 0, then the conditional probability will not be 0 either. V in the denominator is the distinct words number of the whole training data. We implemented Laplace smoothing to all the conditional probabilities in our Naive Bayes classifier.
 
 ## Citation
 

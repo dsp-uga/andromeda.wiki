@@ -17,6 +17,4 @@
   * [NB in Document Classification](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#nb-in-document-classification)
   * [Drawbacks](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#drawbacks)
   * [Optimization](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#optimization)
-    1. Features: Hashing
-    2. [Laplace Smoothing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#laplace-smoothing)
-    3. [Regularization](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#regularization)
+    * [Laplace Smoothing](https://github.com/dsp-uga/team-andromeda-p1/wiki/Naive-Bayes#laplace-smoothing)
