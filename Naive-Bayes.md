@@ -179,5 +179,7 @@ Laplace Smoothing ()
 ## Citation
 
 [1] [Conditional Porbability - Yale University, Department of Statistics](http://www.stat.yale.edu/Courses/1997-98/101/condprob.htm)
+
 [2] [Bayes Theorem - Wikipedia](https://en.wikipedia.org/wiki/Bayes%27_theorem)
+
 [3] [Naive Bayes Text Classification - Stanford University](https://nlp.stanford.edu/IR-book/html/htmledition/naive-bayes-text-classification-1.html)
