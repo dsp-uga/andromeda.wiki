@@ -178,5 +178,3 @@ Therefore, when the word count is zero, the nominator will be 1 instead of 0, th
 [2] [Bayes Theorem - Wikipedia](https://en.wikipedia.org/wiki/Bayes%27_theorem)
 
 [3] [Naive Bayes Text Classification - Stanford University](https://nlp.stanford.edu/IR-book/html/htmledition/naive-bayes-text-classification-1.html)
-
-# Vectors, Mode, Classes
